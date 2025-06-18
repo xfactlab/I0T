@@ -4,6 +4,7 @@
 ## 📜 News
 
 🚀 [2024/12/18] The [arxiv paper](https://arxiv.org/abs/2412.14384) is released!
+
 🚀 [2025/5/15] Our paper has been accepted to the [ACL (main) conference](https://2025.aclweb.org/program/main_papers/)!
 
 
